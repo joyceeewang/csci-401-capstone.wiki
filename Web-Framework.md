@@ -4,13 +4,13 @@ If you wish to view the initial code based that was worked upon, please go [here
 # **Front-end (Javascript, EJS, CSS)**  
 Our client-side scripts are written in pure Javascript, and located in `public/javascripts`. Page views are built with EJS, which dynamically renders the page with information received from the route's GET response. These views are located in `views/pages`. View components that are shareable among multiple pages (such as the header and side navigation bar) are located in views/partials. Stylesheets are written in CSS and located in `/public/css`.
 
-## **`/login`**
+### **`/login`**
 A sign-in page that is the default "index" of the web app and is the redirect if a user tries to access any other route without getting an authorization token via Passport. A single "Log in with Google" button will redirect to a Google account login page. A successful login will redirect to the recommender dashboard.
 
-## **`/recommender-dashboard`**
+### **`/recommender-dashboard`**
 The dashboard page that shows pending letters of recommendation. Each pending letter shows its completion status, what email it was sent to, and a deletion option. When a letter is completed, the recommender can also preview the letter (redirecting to letter-preview page) and download the letter as a pdf. Recommenders can also send new letter of recommendation forms after inputting a target email and a preexisting template to use. A new page (/form-entry) is generated with URL parameters unique to the form.
 
-## **`/template-dashboard`**
+### **`/template-dashboard`**
 The dashboard page that shows the available templates built for the recommender. The dashboard allows editing of preexisting templates or creation of new ones.
 
 ## **`/template-editor`**
@@ -18,7 +18,7 @@ The template editor page allows the creation of a new template or the editing of
 
 *Because Checkbox questions can have multiple selections, each selection has its own tag and fill-text.
 
-## **`/form-entry`**
+### **`/form-entry`**
 The form page for recipients to fill out, based off the template that the recommender chose when sending the initial email. The page contains a URL parameter that is unique to the form. The way this parameter is generated can be found in the recommender-dashboard route upon sending a form in a POST request:
 
 email_lines.push('To: ' + toEmail);
@@ -33,10 +33,10 @@ var email = email_lines.join('\r\n').trim();
 var base64EncodedEmail = new Buffer(email).toString('base64');
 base64EncodedEmail = base64EncodedEmail.replace(/\+/g, '-').replace(/\//g, '_');
 
-## **`/form-completed`**
+### **`/form-completed`**
 A page that replaces form-entry when the form has been completed once. A person who tries to access the link of a submitted form will be redirected to this page as well.
 
-## **`/letter-preview`**
+### **`/letter-preview`**
 When a form has been completed, the letter can now be previewed. When rendered, the boilerplate body of the template is parsed twice, replacing discovered tags with the associated question answer's fill-text. The multiple parsing allows for recommenders to nest tags within the fill-texts of other questions. This page also allows for post-edits on the generated letter through a standard text-editor. Most functionality is client-side and would be found in letter-preview.js in /public/javascripts.
 
 # **Back-end (Node, Express, MongoDB)**
