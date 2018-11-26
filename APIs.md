@@ -12,3 +12,8 @@ The previous group used passport, which provides easy authentication in node.js.
 https://rubaxa.github.io/Sortable/
 
 In order to make the questions have sorting abilities, we used the Sortable API, which could be installed through npm (instructions [here](https://www.npmjs.com/package/sortablejs)). This allows the questions to switch move up and down through clicking, holding, and dragging a question.
+
+**Hummus Recipe**  
+https://www.npmjs.com/package/hummus-recipe  
+
+Hummus Recipe is used to upload PDFs and used them when creating the final letter pdf. 
