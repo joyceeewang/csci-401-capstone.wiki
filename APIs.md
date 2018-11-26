@@ -17,3 +17,8 @@ In order to make the questions have sorting abilities, we used the Sortable API,
 https://www.npmjs.com/package/hummus-recipe  
 
 Hummus Recipe is used to upload PDFs and used them when creating the final letter pdf. 
+
+**Express-fileupload** 
+https://www.npmjs.com/package/express-fileupload  
+
+This is used to upload files and req files.
