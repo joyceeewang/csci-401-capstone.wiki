@@ -6,4 +6,9 @@ The previous group used used HTML 2 PDF Rocket, a service that converts HTML pag
 **Google Sign-in & Authentication (Passport)**  
 http://www.passportjs.org/
 
-The previous group used passport, which provides easy authentication in node.js. It's completely free and allows us to access the user's authentication token so we can gain access to certain parts of his/her google account (like email) as well as save user info to the database. In order to set this up again, you have to set up a new application on the google cloud console and copy the new client ID/secret into the app's config file. There are many online tutorials to help with this, such as: https://scotch.io/tutorials/easy-node-authentication-google
+The previous group used passport, which provides easy authentication in node.js. It's completely free and allows us to access the user's authentication token so we can gain access to certain parts of his/her google account (like email) as well as save user info to the database. In order to set this up again, you have to set up a new application on the google cloud console and copy the new client ID/secret into the app's config file. There are many online tutorials to help with this, such as: https://scotch.io/tutorials/easy-node-authentication-**google
+
+**Sortable**  
+https://rubaxa.github.io/Sortable/
+
+In order to make the questions have sorting abilities, we used the Sortable API, which could be installed through npm (instructions [here](https://www.npmjs.com/package/sortablejs)). This allows the questions to switch move up and down through clicking, holding, and dragging a question.
