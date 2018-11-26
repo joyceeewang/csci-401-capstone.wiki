@@ -1,4 +1,4 @@
-**CSCI 401 Fall 2018 ** 
+**CSCI 401 Fall 2018** 
 
 **Team**  
 Hyuck Ju Kim (hyuckjuk@usc.edu)  
