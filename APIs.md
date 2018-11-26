@@ -1,0 +1,9 @@
+**HTML 2 PDF Rocket**  
+https://www.html2pdfrocket.com/
+
+The previous group used used HTML 2 PDF Rocket, a service that converts HTML pages into PDFs, invoked via pure Javascript. The service has a free payment model at low volumes of conversions, with 200 free conversion credits per month. This was more than enough for the use case of our letter generator and our current expected number of users. Our strategy to convert letters into PDFs is to first display the completed letter (including letterhead and signature) on the letter preview page. Then, an API call to HTML 2 PDF Rocket converts the preview page into a PDF and then downloads it.
+
+**Google Sign-in & Authentication (Passport)**  
+http://www.passportjs.org/
+
+The previous group used passport, which provides easy authentication in node.js. It's completely free and allows us to access the user's authentication token so we can gain access to certain parts of his/her google account (like email) as well as save user info to the database. In order to set this up again, you have to set up a new application on the google cloud console and copy the new client ID/secret into the app's config file. There are many online tutorials to help with this, such as: https://scotch.io/tutorials/easy-node-authentication-google
