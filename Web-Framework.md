@@ -1,5 +1,5 @@
 This project was started in Spring 2018 and continued in Fall 2018.  
-If you wish to view the initial code based that was worked upon, please go [here](https://github.com/cherriewang/csci-401-capstone/wiki/Web-Framework), where the first team has described their code.
+If you wish to view the initial code based that was worked upon, please go [here](https://github.com/cherriewang/csci-401-capstone/wiki), where the first team has described their code.
 
 # **Front-end (Javascript, EJS, CSS)**  
 Our client-side scripts are written in pure Javascript, and located in `public/javascripts`. Page views are built with EJS, which dynamically renders the page with information received from the route's GET response. These views are located in `views/pages`. View components that are shareable among multiple pages (such as the header and side navigation bar) are located in views/partials. Stylesheets are written in CSS and located in `/public/css`.
