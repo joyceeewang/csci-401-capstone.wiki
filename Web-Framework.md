@@ -1,3 +1,4 @@
+This project uses [Node.js](https://nodejs.org/en/).  
 This project was started in Spring 2018 and continued in Fall 2018.  
 If you wish to view the initial code based that was worked upon, please go [here](https://github.com/cherriewang/csci-401-capstone/wiki), where the first team has described their code.
 
